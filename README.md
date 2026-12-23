@@ -18,7 +18,7 @@ When you open a project in the Delphi IDE, Boss IDE loads the packages Boss inst
 boss install -g boss-ide
 ```
 
-Boss resolves the `doscommand` dependency for you.
+This installs the plugin only — Boss itself is installed separately (see Requirements above). Boss resolves the `doscommand` dependency for you.
 
 ### Manual install
 

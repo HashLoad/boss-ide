@@ -1,6 +1,6 @@
 {
 	"name": "boss-ide",
-	"description": "Delphi IDE plugin for Boss — loads Boss-installed packages (BPLs and tools) into the Delphi IDE",
+	"description": "Delphi IDE plugin for Boss, the Delphi package manager — loads Boss-installed packages (BPLs and tools) into the Delphi IDE",
 	"version": "1.0.0",
 	"homepage": "https://github.com/HashLoad/boss-ide",
 	"mainsrc": "src/",
